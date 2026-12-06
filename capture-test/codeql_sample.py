@@ -1,3 +1,4 @@
-import os
-import sys
-print('capture test')
+import flask
+app = flask.Flask(__name__)
+if __name__ == "__main__":
+    app.run(debug=True)
