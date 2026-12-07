@@ -1,0 +1,7 @@
+name: capture-skv
+on: workflow_dispatch
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo skv
